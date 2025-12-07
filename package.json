@@ -1,0 +1,28 @@
+{
+  "name": "e-comers-project",
+  "version": "1.0.0",
+  "description": "This IS a e-comers project for our practice backend.",
+  "license": "ISC",
+  "author": "Mashudur Rahman (Mahir)",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "install": "^0.13.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^9.0.0",
+    "multer": "^2.0.2",
+    "nodemailer": "^7.0.11",
+    "npm": "^11.6.4",
+    "stripe": "^20.0.0",
+    "uuid": "^13.0.0",
+    "validator": "^13.15.23"
+  }
+}

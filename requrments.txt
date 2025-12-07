@@ -1,0 +1,21 @@
+userModel
+
+Full Name
+email
+pasword
+cart 
+isAdmin
+Order
+contact
+picthure
+
+
+
+product
+imgaige
+Name
+price
+discaut
+bgcolor
+penelColor
+textColor
